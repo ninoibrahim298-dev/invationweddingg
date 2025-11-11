@@ -1,0 +1,217 @@
+/* General Styles */
+body {
+  font-family: "Arial", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  color: #333;
+  line-height: 1.6;
+}
+
+.invitation-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.5em;
+  color: #d4af37;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.header p {
+  font-size: 1.2em;
+  color: #666;
+}
+
+/* Couple Section */
+.couple-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.couple-photos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.photo-frame {
+  border: 5px solid #d4af37;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 150px;
+  height: 200px;
+  margin: 0 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heart {
+  font-size: 3em;
+  color: #e91e63;
+  margin: 0 20px;
+}
+
+#couple-names {
+  font-size: 1.8em;
+  color: #333;
+  margin-top: 20px;
+}
+
+/* Details Section */
+.details-section {
+  margin-bottom: 40px;
+}
+
+.details-section h3 {
+  text-align: center;
+  font-size: 1.8em;
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.detail-item strong {
+  color: #555;
+}
+
+/* Gift Section */
+.gift-section {
+  margin-bottom: 40px;
+}
+
+.gift-section h3 {
+  text-align: center;
+  font-size: 1.8em;
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+.gift-options {
+  display: flex;
+  justify-content: space-around;
+}
+
+.gift-option {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 45%;
+  text-align: center;
+}
+
+.gift-option h4 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #d4af37;
+  color: white;
+  border-radius: 10px;
+}
+
+/* Intro Page Styles */
+.intro-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.intro-content {
+  text-align: center;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.intro-title {
+  font-size: 3em;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.intro-subtitle {
+  font-size: 1.5em;
+  margin-bottom: 30px;
+}
+
+.enter-btn {
+  background: #d4af37;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2em;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.enter-btn:hover {
+  background: #b8952a;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .couple-photos {
+    flex-direction: column;
+  }
+
+  .photo-frame {
+    margin: 10px 0;
+  }
+
+  .heart {
+    margin: 10px 0;
+  }
+
+  .gift-options {
+    flex-direction: column;
+  }
+
+  .gift-option {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .intro-title {
+    font-size: 2em;
+  }
+
+  .intro-subtitle {
+    font-size: 1.2em;
+  }
+}
